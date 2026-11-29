@@ -214,11 +214,12 @@ function handleClearAllFavorites() {
   </small>
 </div>
 
-      <button
-        type="button"
-        onClick={handleGenerate}
-        disabled={!mood || !category || isTyping || isLoading}
-      >
+     <button
+  type="button"
+  className={isLoading ? "generate-button is-loading" : "generate-button"}
+  onClick={handleGenerate}
+  disabled={!mood || !category || isTyping || isLoading}
+>
   {isLoading
   ? "Asking AI..."
   : isTyping
