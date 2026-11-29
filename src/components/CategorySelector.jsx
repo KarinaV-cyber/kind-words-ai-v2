@@ -1,13 +1,13 @@
 
 function CategorySelector({ selectedCategory, onCategoryChange }) {
   const categories = [
-    "Work Stress",
-    "Confidence",
-    "Relationships",
-    "Personal Growth",
-    "Motivation",
-    "Difficult Day"
-  ];
+  { name: "Work Stress", emoji: "💼" },
+  { name: "Confidence", emoji: "✨" },
+  { name: "Relationships", emoji: "❤️" },
+  { name: "Personal Growth", emoji: "🌱" },
+  { name: "Motivation", emoji: "🔥" },
+  { name: "Difficult Day", emoji: "🌈" }
+];
 
   return (
     <section className="category-selector">
@@ -15,16 +15,16 @@ function CategorySelector({ selectedCategory, onCategoryChange }) {
       <p>Choose a topic that's on your mind.</p>
 
       <div className="category-options">
-        {categories.map((category) => (
-          <button
-            key={category}
-            type="button"
-            onClick={() => onCategoryChange(category)}
-            aria-pressed={selectedCategory === category}
-          >
-            {category}
-          </button>
-        ))}
+       {categories.map((category) => (
+  <button
+    key={category.name}
+    type="button"
+    onClick={() => onCategoryChange(category.name)}
+    aria-pressed={selectedCategory === category.name}
+  >
+    {category.emoji} {category.name}
+  </button>
+))}
       </div>
 
       {selectedCategory && (

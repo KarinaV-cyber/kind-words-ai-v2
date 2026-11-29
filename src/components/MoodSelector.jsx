@@ -1,13 +1,13 @@
 
 function MoodSelector({ selectedMood, onMoodChange }) {
-  const moods = [
-    "Happy",
-    "Stressed",
-    "Overwhelmed",
-    "Anxious",
-    "Sad",
-    "Hopeful"
-  ];
+ const moods = [
+  { name: "Happy", emoji: "😊" },
+  { name: "Stressed", emoji: "😣" },
+  { name: "Overwhelmed", emoji: "😵‍💫" },
+  { name: "Anxious", emoji: "😟" },
+  { name: "Sad", emoji: "💙" },
+  { name: "Hopeful", emoji: "🌱" }
+];
 
   return (
     <section className="mood-selector">
@@ -15,16 +15,16 @@ function MoodSelector({ selectedMood, onMoodChange }) {
       <p>Choose the feeling that best describes your day.</p>
 
       <div className="mood-options">
-        {moods.map((mood) => (
-          <button
-            key={mood}
-            type="button"
-            onClick={() => onMoodChange(mood)}
-            aria-pressed={selectedMood === mood}
-          >
-            {mood}
-          </button>
-        ))}
+      {moods.map((mood) => (
+  <button
+    key={mood.name}
+    type="button"
+    onClick={() => onMoodChange(mood.name)}
+    aria-pressed={selectedMood === mood.name}
+  >
+    {mood.emoji} {mood.name}
+  </button>
+))}
       </div>
 
       {selectedMood && <p>You selected: {selectedMood}</p>}

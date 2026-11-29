@@ -19,7 +19,7 @@ const openai = new OpenAI({
 
 app.post("/api/kind-words", async (req, res) => {
   try {
-    const { mood, category } = req.body;
+    const { mood, category, personalContext } = req.body;
 
     if (!mood || !category) {
       return res.status(400).json({
@@ -31,7 +31,18 @@ app.post("/api/kind-words", async (req, res) => {
       model: "gpt-4.1-mini",
       instructions:
         "You are Kind Words AI, a warm, thoughtful, and encouraging assistant. Generate a personalized, uplifting message. Be empathetic, natural, and supportive. Avoid generic clichés. Keep your response between 2 and 4 sentences.",
-      input: `The user's current mood is ${mood}. Their selected category is ${category}. Write a thoughtful message to encourage them.`
+     input: `
+The user's current mood is ${mood}.
+Their selected category is ${category}.
+
+What is happening in their life:
+${personalContext?.trim() || "The user has not provided additional details."}
+
+Write a thoughtful, personalized message that acknowledges their situation.
+Be warm, empathetic, and encouraging. Avoid generic clichés.
+Do not judge, lecture, or make assumptions.
+Keep the response between 2 and 4 sentences.
+`
     });
 
     res.json({
@@ -45,4 +56,8 @@ app.post("/api/kind-words", async (req, res) => {
       error: "Unable to generate your kind words. Please try again."
     });
   }
+});
+
+app.listen(3001, () => {
+  console.log("Kind Words AI server running on port 3001");
 });

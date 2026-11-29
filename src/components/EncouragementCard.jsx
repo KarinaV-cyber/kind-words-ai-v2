@@ -2,6 +2,7 @@
 import { useState, useEffect } from "react";
 
 function EncouragementCard({ mood, category }) {
+  const [personalContext, setPersonalContext] = useState("");
   const [generatedMessage, setGeneratedMessage] = useState("");
   const [displayedMessage, setDisplayedMessage] = useState("");
   const [isTyping, setIsTyping] = useState(false);
@@ -43,10 +44,11 @@ async function handleGenerate() {
       headers: {
         "Content-Type": "application/json",
       },
-      body: JSON.stringify({
-        mood,
-        category,
-      }),
+    body: JSON.stringify({
+  mood,
+  category,
+  personalContext,
+}),
     });
 
     const data = await response.json();
@@ -188,6 +190,29 @@ function handleClearAllFavorites() {
         Choose your mood and category, then generate
         a little encouragement for your day.
       </p>
+      <div className="personal-context">
+  <label htmlFor="personalContext">
+    What's been happening in your life? 💭
+  </label>
+
+  <p>
+    Share a little about what's on your mind.
+    We'll use it to personalize your message.
+  </p>
+
+  <textarea
+    id="personalContext"
+    value={personalContext}
+    onChange={(event) => setPersonalContext(event.target.value)}
+    placeholder="For example: I've been feeling overwhelmed at work lately..."
+    rows="4"
+    maxLength="1000"
+  />
+
+  <small>
+    Optional · Up to 1,000 characters
+  </small>
+</div>
 
       <button
         type="button"
