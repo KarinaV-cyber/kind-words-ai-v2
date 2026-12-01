@@ -81,19 +81,25 @@ main {
   background: #F0F4FF;
   color: #435B88;
   border: 1px solid #E0E8F8;
-  border-radius: 12px;
-  padding: 13px 20px;
-  font-size: 0.95rem;
+  border-radius: 14px;
+  padding: 14px 21px;
+  font-size: 0.96rem;
   font-weight: 600;
   cursor: pointer;
-  transition: all 0.2s ease;
+  box-shadow: 0 3px 8px rgba(52, 77, 130, 0.04);
+  transition:
+    background 0.25s ease,
+    border-color 0.25s ease,
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
 }
 
 .mood-options button:hover,
 .category-options button:hover {
   background: #E1E9FC;
   border-color: #9AAED8;
-  transform: translateY(-2px);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 14px rgba(52, 77, 130, 0.10);
 }
 
 /* Selected button */
@@ -103,6 +109,8 @@ main {
   background: #344D82;
   border-color: #344D82;
   color: #FFFFFF;
+  box-shadow: 0 5px 14px rgba(52, 77, 130, 0.20);
+  transform: translateY(-1px);
 }
 
 /* Generate button */
@@ -408,4 +416,83 @@ button:focus-visible {
   to {
     transform: rotate(360deg);
   }
+}
+
+/* Koko's welcome section */
+.koko-welcome {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  background: linear-gradient(135deg, #FFF0F5, #F0EBFF, #EAF4FF);
+  border: 1px solid #F2DCEB;
+  border-radius: 22px;
+  padding: 25px;
+  margin-bottom: 25px;
+  box-shadow: 0 5px 18px rgba(52, 77, 130, 0.08);
+}
+
+.koko-heart {
+  font-size: 4.5rem;
+  line-height: 1;
+  animation: kokoFloat 3s ease-in-out infinite;
+}
+
+.koko-message {
+  text-align: left;
+}
+
+.koko-message h1 {
+  color: #344D82;
+  font-size: 1.8rem;
+  margin-bottom: 8px;
+}
+
+.koko-message p {
+  color: #7183A8;
+  font-size: 1rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+@keyframes kokoFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+@media (max-width: 600px) {
+  .koko-welcome {
+    flex-direction: column;
+    text-align: center;
+    gap: 12px;
+  }
+
+  .koko-message {
+    text-align: center;
+  }
+
+  .koko-message h1 {
+    font-size: 1.5rem;
+  }
+}
+
+/* Koko mascot illustration */
+.koko-image-container {
+  width: 150px;
+  height: 150px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.koko-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  animation: kokoFloat 3s ease-in-out infinite;
 }
