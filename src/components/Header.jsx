@@ -21,11 +21,11 @@ function Header() {
 
       {/* Koko mascot */}
       <div className="koko-image-container">
-        <img
-          src="/images/koko.png"
-          alt="Koko, the Kind Words AI heart mascot"
-          className="koko-image"
-        />
+       <img
+  src="/images/koko-welcome.png"
+  alt="Koko, your cheerful heart-shaped companion"
+  className="koko-image"
+/>
       </div>
 
       {/* Koko's welcome message */}

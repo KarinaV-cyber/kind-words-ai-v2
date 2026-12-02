@@ -32,6 +32,8 @@ const [error, setError] = useState("");
 
    
 async function handleGenerate() {
+ 
+
   setIsLoading(true);
   setError("");
   setGeneratedMessage("");
@@ -52,6 +54,7 @@ async function handleGenerate() {
     });
 
     const data = await response.json();
+  
 
     if (!response.ok) {
       throw new Error(data.error || "Unable to generate your message.");

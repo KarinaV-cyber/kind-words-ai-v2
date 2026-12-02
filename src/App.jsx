@@ -4,6 +4,7 @@ import Header from "./components/Header";
 import MoodSelector from "./components/MoodSelector";
 import CategorySelector from "./components/CategorySelector";
 import EncouragementCard from "./components/EncouragementCard";
+import KindnessHub from "./components/KindnessHub";
 import "./App.css";
 
 function App() {
@@ -32,10 +33,7 @@ function App() {
           />
         </section>
 
-        <aside className="kindness-hub">
-          <h2>Kindness Hub 💗</h2>
-          <p>Your little space for encouragement and growth.</p>
-        </aside>
+        <KindnessHub />
       </main>
     </div>
   );
