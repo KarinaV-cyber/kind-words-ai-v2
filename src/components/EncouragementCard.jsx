@@ -182,58 +182,62 @@ function handleClearAllFavorites() {
       favorite.category === generatedCategory
   );
 
-  return (
+ 
+return (
     <section className="encouragement-card">
-      <h2>A Little Kindness for You 💙</h2>
 
-      <p>
-        Choose your mood and category, then generate
-        a little encouragement for your day.
-      </p>
       <div className="personal-context">
-  <label htmlFor="personalContext">
-    What's been happening in your life? 💭
-  </label>
+        <label htmlFor="personalContext">
+          What's on your mind? ♡
+        </label>
 
-  <p>
-    Share a little about what's on your mind.
-    We'll use it to personalize your message.
-  </p>
+        <p>
+          Share a little about what you're going through,
+          if you'd like.
+        </p>
 
-  <textarea
-    id="personalContext"
-    value={personalContext}
-    onChange={(event) => setPersonalContext(event.target.value)}
-    placeholder="For example: I've been feeling overwhelmed at work lately..."
-    rows="4"
-    maxLength="1000"
-  />
+        <textarea
+          id="personalContext"
+          value={personalContext}
+          onChange={(event) => setPersonalContext(event.target.value)}
+          placeholder="I'm here to listen. Tell me what's on your heart..."
+          rows="4"
+          maxLength="1000"
+        />
 
-  <small>
-    Optional · Up to 1,000 characters
-  </small>
-</div>
+        <div className="context-footer">
+          <small>Optional</small>
+          <small>{personalContext.length} / 1000</small>
+        </div>
+      </div>
 
-     <button
+
+    
+<button
   type="button"
   className={isLoading ? "generate-button is-loading" : "generate-button"}
   onClick={handleGenerate}
   disabled={!mood || !category || isTyping || isLoading}
 >
   {isLoading
-  ? "Asking AI..."
-  : isTyping
-  ? "Creating your message..."
-  : "Generate My Kind Words ✨"}
+    ? "Finding kind words for you..."
+    : isTyping
+    ? "Writing your little note..."
+    : "✨ Give Me Some Kind Words"}
 </button>
+
+<p className="generate-reassurance">
+  A little kindness, made just for you. 💗
+</p>
 
 {error && (
   <p className="error-message">{error}</p>
 )}
 
       {displayedMessage && (
-        <div className="generated-message">
-          <p>{displayedMessage}</p>
+  <div className="generated-message">
+    <h3>💌 A little kindness from Koko</h3>
+    <p>{displayedMessage}</p>
 
           {!isTyping && (
             <div className="message-actions">
@@ -250,9 +254,9 @@ function handleClearAllFavorites() {
                 className={`favorite-button ${isFavorite ? "is-saved" : ""}`}
                 onClick={handleToggleFavorite}
               >
-                {isFavorite
-                  ? "♥ Saved to Favorites"
-                  : "♡ Save to Favorites"}
+               {isFavorite
+  ? "♥ Saved to My Kind Words"
+  : "♡ Save to My Kind Words"}
               </button>
             </div>
           )}

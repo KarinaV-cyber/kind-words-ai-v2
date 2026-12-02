@@ -1,4 +1,4 @@
-
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&display=swap');
 /* Main application */
 
 #root {
@@ -495,4 +495,843 @@ button:focus-visible {
   height: 100%;
   object-fit: contain;
   animation: kokoFloat 3s ease-in-out infinite;
+}
+
+/* Dashboard Layout */
+
+.app {
+  max-width: 1280px;
+}
+
+.dashboard {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  gap: 28px;
+  align-items: start;
+}
+
+.dashboard-main {
+  min-width: 0;
+}
+
+/* Kindness Hub */
+
+.kindness-hub {
+  background: #FFF0F5;
+  border: 1px solid #F4C9D6;
+  border-radius: 24px;
+  padding: 24px;
+  box-shadow: 0 6px 20px rgba(52, 77, 130, 0.06);
+}
+
+.kindness-hub h2 {
+  color: #344D82;
+  font-size: 1.5rem;
+  margin: 0 0 12px;
+}
+
+.kindness-hub p {
+  color: #76687D;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* Responsive Dashboard */
+
+@media (max-width: 900px) {
+  .dashboard {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}
+
+/* ========================================
+   Kind Words AI - Dreamy Dashboard Theme
+   ======================================== */
+
+:root {
+  --royal-blue: #173578;
+  --deep-blue: #29468F;
+  --dreamy-blue: #ACD5FA;
+  --soft-lavender: #E5DFF8;
+  --koko-pink: #F58DBB;
+  --blush-cream: #FFF3F2;
+  --sunshine-gold: #FFD365;
+}
+
+/* Dreamy page background */
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(
+      ellipse at top left,
+      #ACD5FA 0%,
+      transparent 45%
+    ),
+    radial-gradient(
+      ellipse at top right,
+      #B9D8FF 0%,
+      transparent 40%
+    ),
+    radial-gradient(
+      ellipse at bottom left,
+      #F8CFE5 0%,
+      transparent 45%
+    ),
+    linear-gradient(
+      135deg,
+      #DDE5FF,
+      #F3E5FA,
+      #FFF3F2
+    );
+  background-attachment: fixed;
+  color: var(--royal-blue);
+}
+
+/* Application container */
+
+.app {
+  max-width: 1440px;
+  padding: 30px 32px 50px;
+  box-sizing: border-box;
+}
+
+/* Dashboard structure */
+
+.dashboard {
+  grid-template-columns: minmax(0, 3fr) minmax(0, 1fr);
+  gap: 22px;
+}
+
+/* Unified encouragement panel */
+
+.dashboard-main {
+  background: linear-gradient(
+    160deg,
+    rgba(255, 255, 255, 0.94),
+    rgba(255, 243, 242, 0.95)
+  );
+  border: 2px solid rgba(255, 255, 255, 0.85);
+  border-radius: 32px;
+  padding: 28px;
+  box-shadow: 0 12px 35px rgba(72, 66, 130, 0.12);
+}
+
+/* Remove individual card backgrounds */
+
+.dashboard-main .mood-selector,
+.dashboard-main .category-selector,
+.dashboard-main .encouragement-card {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  border-radius: 0;
+  padding: 12px 0;
+}
+
+/* Dashboard headings */
+
+.mood-selector h2,
+.category-selector h2,
+.encouragement-card h2,
+.kindness-hub h2 {
+  color: var(--royal-blue);
+  font-weight: 700;
+}
+
+/* Kindness Hub panel */
+
+.kindness-hub {
+  background: linear-gradient(
+    145deg,
+    #F0E9FF,
+    #FBE8F3
+  );
+  border: 2px solid rgba(255, 255, 255, 0.85);
+  border-radius: 30px;
+  padding: 22px;
+  box-shadow: 0 10px 30px rgba(72, 66, 130, 0.10);
+}
+
+/* Responsive dashboard */
+
+@media (max-width: 900px) {
+  .dashboard {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .app {
+    padding: 20px 12px 35px;
+  }
+
+  .dashboard-main {
+    padding: 18px;
+    border-radius: 24px;
+  }
+
+  .kindness-hub {
+    padding: 18px;
+    border-radius: 24px;
+  }
+}
+
+/* ========================================
+   Koko's Dreamy Header
+   ======================================== */
+
+.dreamy-header {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr;
+  align-items: center;
+  gap: 20px;
+  min-height: 280px;
+  margin-bottom: 24px;
+  padding: 20px;
+  isolation: isolate;
+}
+
+/* Brand title and tagline */
+
+.brand-intro {
+  position: relative;
+  z-index: 1;
+}
+
+.brand-intro h1 {
+  font-family: "Caveat", cursive;
+  font-size: clamp(2.8rem, 5vw, 5rem);
+  font-weight: 700;
+  color: var(--royal-blue);
+  line-height: 1.1;
+  margin: 0 0 15px;
+}
+
+.brand-intro h1 span {
+  color: var(--royal-blue);
+}
+
+.brand-intro p {
+  font-family: "Caveat", cursive;
+  font-size: clamp(1.5rem, 2.5vw, 2.2rem);
+  color: var(--royal-blue);
+  line-height: 1.3;
+  margin: 0;
+}
+
+/* Larger Koko mascot */
+
+.dreamy-header .koko-image-container {
+  width: 100%;
+  height: 280px;
+  position: relative;
+  z-index: 1;
+}
+
+.dreamy-header .koko-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(
+    0 10px 15px rgba(190, 92, 145, 0.18)
+  );
+}
+
+/* Koko's welcome message */
+
+.dreamy-header .koko-message {
+  text-align: center;
+  position: relative;
+  z-index: 1;
+  font-family: "Caveat", cursive;
+}
+
+.koko-message h2 {
+  color: var(--royal-blue);
+  font-size: clamp(2rem, 3vw, 3rem);
+  line-height: 1.1;
+  margin: 0;
+}
+
+.dreamy-header .koko-message p {
+  color: var(--royal-blue);
+  font-size: 1.6rem;
+  line-height: 1.3;
+}
+
+.koko-love {
+  display: block;
+  font-size: 2.5rem;
+  color: var(--koko-pink);
+  margin: 5px 0;
+}
+
+/* Decorative hearts and sparkles */
+
+.header-decorations {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.floating-heart,
+.floating-sparkle {
+  position: absolute;
+  animation: kokoFloat 4s ease-in-out infinite;
+}
+
+.floating-heart {
+  color: var(--koko-pink);
+  font-size: 2.5rem;
+}
+
+.heart-one {
+  top: 12%;
+  left: 3%;
+  transform: rotate(-20deg);
+}
+
+.heart-two {
+  top: 8%;
+  right: 25%;
+  animation-delay: 1s;
+}
+
+.floating-sparkle {
+  color: var(--sunshine-gold);
+  font-size: 2.5rem;
+}
+
+.sparkle-one {
+  bottom: 15%;
+  left: 36%;
+}
+
+.sparkle-two {
+  top: 12%;
+  right: 4%;
+  color: white;
+  animation-delay: 1.5s;
+}
+
+/* Soft decorative clouds */
+
+.dreamy-header::before,
+.dreamy-header::after {
+  content: "";
+  position: absolute;
+  width: 180px;
+  height: 100px;
+  background: rgba(255, 255, 255, 0.5);
+  border-radius: 100px;
+  z-index: -1;
+  box-shadow:
+    40px -30px 0 rgba(255, 255, 255, 0.4),
+    80px 0 0 rgba(255, 255, 255, 0.4);
+}
+
+.dreamy-header::before {
+  bottom: 0;
+  left: 0;
+}
+
+.dreamy-header::after {
+  top: 30px;
+  right: 80px;
+}
+
+/* Mobile welcome area */
+
+@media (max-width: 900px) {
+  .dreamy-header {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding: 20px 10px;
+  }
+
+  .dreamy-header .koko-image-container {
+    height: 220px;
+  }
+
+  .brand-intro h1 {
+    font-size: 3.5rem;
+  }
+
+  .dreamy-header .koko-message p {
+    font-size: 1.5rem;
+  }
+
+  .dreamy-header::before,
+  .dreamy-header::after {
+    width: 90px;
+    height: 60px;
+  }
+}
+
+/* Respect reduced motion preferences */
+
+@media (prefers-reduced-motion: reduce) {
+  .koko-image,
+  .floating-heart,
+  .floating-sparkle {
+    animation: none;
+  }
+}
+
+/* ========================================
+   Dreamy Mood Cards
+   ======================================== */
+
+.mood-selector h2 {
+  font-family: "Caveat", cursive;
+  font-size: 2.3rem;
+  color: var(--royal-blue);
+  margin-bottom: 6px;
+}
+
+.mood-options {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 12px;
+  margin: 22px 0 16px;
+}
+
+/* Individual mood card */
+
+.mood-options .mood-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 115px;
+  padding: 14px 6px;
+  background: linear-gradient(
+    145deg,
+    #F0EBFF,
+    #E5DFF8
+  );
+  border: 2px solid #DDD4F5;
+  border-radius: 20px;
+  color: var(--royal-blue);
+  box-shadow: 0 5px 10px rgba(72, 66, 130, 0.08);
+  transition: all 0.25s ease;
+}
+
+/* Large expressive emojis */
+
+.mood-emoji {
+  font-size: 2.8rem;
+  line-height: 1.2;
+  transition: transform 0.25s ease;
+}
+
+.mood-name {
+  font-size: 0.85rem;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+/* Hover effect */
+
+.mood-options .mood-card:hover {
+  background: #DDD4F5;
+  border-color: #B9A9E5;
+  transform: translateY(-5px);
+  box-shadow: 0 8px 18px rgba(72, 66, 130, 0.15);
+}
+
+.mood-card:hover .mood-emoji {
+  transform: scale(1.12);
+}
+
+/* Selected mood */
+
+.mood-options .mood-card[aria-pressed="true"] {
+  background: linear-gradient(
+    145deg,
+    #4263B5,
+    #29468F
+  );
+  border-color: #173578;
+  color: #FFFFFF;
+  box-shadow: 0 6px 18px rgba(41, 70, 143, 0.25);
+}
+
+/* Reassuring message */
+
+.mood-selector .mood-reassurance {
+  font-family: "Caveat", cursive;
+  font-size: 1.4rem;
+  color: var(--royal-blue);
+  text-align: center;
+  margin: 10px 0;
+}
+
+/* Responsive mood cards */
+
+@media (max-width: 1200px) {
+  .mood-options {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .mood-options {
+    gap: 8px;
+  }
+
+  .mood-options .mood-card {
+    min-height: 100px;
+    padding: 12px 4px;
+    border-radius: 16px;
+  }
+
+  .mood-emoji {
+    font-size: 2.3rem;
+  }
+
+  .mood-name {
+    font-size: 0.75rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mood-options .mood-card,
+  .mood-emoji {
+    transition: none;
+  }
+
+  .mood-options .mood-card:hover,
+  .mood-card:hover .mood-emoji {
+    transform: none;
+  }
+}
+
+/* ========================================
+   Dreamy Category Buttons
+   ======================================== */
+
+.category-selector h2 {
+  font-family: "Caveat", cursive;
+  font-size: 2.3rem;
+  color: var(--royal-blue);
+  margin-bottom: 6px;
+}
+
+.category-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+/* Category pill shape */
+
+.category-options .category-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 18px;
+  border: 2px solid rgba(52, 77, 130, 0.08);
+  border-radius: 50px;
+  color: var(--royal-blue);
+  font-size: 0.9rem;
+  font-weight: 600;
+  box-shadow: 0 4px 10px rgba(72, 66, 130, 0.06);
+  transition: all 0.25s ease;
+}
+
+/* Individual pastel colors */
+
+.category-pill.blue {
+  background: #E0E9FC;
+}
+
+.category-pill.pink {
+  background: #FCE4F0;
+}
+
+.category-pill.rose {
+  background: #F9DDE8;
+}
+
+.category-pill.green {
+  background: #DFF0E3;
+}
+
+.category-pill.yellow {
+  background: #FFF0D1;
+}
+
+.category-pill.lavender {
+  background: #E5DFF8;
+}
+
+/* Category emojis */
+
+.category-emoji {
+  font-size: 1.4rem;
+  line-height: 1.2;
+}
+
+/* Hover effect */
+
+.category-options .category-pill:hover {
+  transform: translateY(-3px);
+  border-color: #B9A9E5;
+  box-shadow: 0 6px 14px rgba(72, 66, 130, 0.12);
+}
+
+/* Selected category */
+
+.category-options .category-pill[aria-pressed="true"] {
+  background: linear-gradient(
+    145deg,
+    #4263B5,
+    #29468F
+  );
+  color: #FFFFFF;
+  border-color: #173578;
+  box-shadow: 0 5px 14px rgba(41, 70, 143, 0.20);
+}
+
+/* Mobile category buttons */
+
+@media (max-width: 600px) {
+  .category-options {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .category-options .category-pill {
+    padding: 12px 8px;
+    font-size: 0.8rem;
+    min-height: 48px;
+  }
+
+  .category-emoji {
+    font-size: 1.2rem;
+  }
+
+  .category-name {
+    overflow-wrap: anywhere;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .category-options .category-pill {
+    transition: none;
+  }
+
+  .category-options .category-pill:hover {
+    transform: none;
+  }
+}
+
+/* ========================================
+   Koko's Encouragement Experience
+   ======================================== */
+
+.dashboard-main .encouragement-card {
+  padding-top: 18px;
+}
+
+/* Personal context area */
+
+.personal-context {
+  margin: 10px 0 24px;
+}
+
+.personal-context label {
+  font-family: "Caveat", cursive;
+  font-size: 2.3rem;
+  font-weight: 700;
+  color: var(--royal-blue);
+  margin-bottom: 6px;
+}
+
+.personal-context p {
+  color: #76687D;
+  font-size: 0.95rem;
+}
+
+/* Dreamy textbox */
+
+.personal-context textarea {
+  min-height: 140px;
+  background: #FFFCFF;
+  border: 2px solid #DDD4F5;
+  border-radius: 20px;
+  padding: 18px;
+  color: var(--royal-blue);
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.personal-context textarea::placeholder {
+  color: #9186A5;
+}
+
+.personal-context textarea:focus {
+  background: #FFFFFF;
+  border-color: #B9A9E5;
+  box-shadow: 0 0 0 4px rgba(185, 169, 229, 0.18);
+}
+
+/* Character counter */
+
+.context-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.context-footer small {
+  color: #76687D;
+  font-size: 0.8rem;
+}
+
+/* Main encouragement button */
+
+.encouragement-card > .generate-button {
+  background: linear-gradient(
+    135deg,
+    #4263B5,
+    #173578
+  );
+  border: none;
+  border-radius: 50px;
+  padding: 20px 24px;
+  font-family: "Caveat", cursive;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #FFFFFF;
+  box-shadow: 0 8px 20px rgba(41, 70, 143, 0.22);
+  transition: all 0.25s ease;
+}
+
+.encouragement-card > .generate-button:hover:not(:disabled) {
+  background: linear-gradient(
+    135deg,
+    #5274C7,
+    #29468F
+  );
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(41, 70, 143, 0.28);
+}
+
+.encouragement-card > .generate-button:disabled {
+  background: #A4B3D4;
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+/* Reassuring message */
+
+.encouragement-card > .generate-reassurance {
+  font-family: "Caveat", cursive;
+  font-size: 1.4rem;
+  color: var(--royal-blue);
+  text-align: center;
+  margin: 12px 0 20px;
+}
+
+/* Generated encouragement card */
+
+.generated-message {
+  background: linear-gradient(
+    135deg,
+    #F0EBFF,
+    #FCE4F0
+  );
+  border: 2px solid #E5DFF8;
+  border-radius: 24px;
+  padding: 28px;
+  color: var(--royal-blue);
+  box-shadow: 0 6px 18px rgba(72, 66, 130, 0.08);
+}
+
+.generated-message h3 {
+  font-family: "Caveat", cursive;
+  font-size: 2rem;
+  color: var(--royal-blue);
+  margin: 0 0 16px;
+}
+
+.generated-message p {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: var(--royal-blue);
+}
+
+/* Copy and save buttons */
+
+.message-actions {
+  align-items: center;
+}
+
+.message-actions .copy-button,
+.message-actions .favorite-button {
+  border-radius: 50px;
+  padding: 12px 18px;
+  margin: 0;
+  font-size: 0.85rem;
+}
+
+.message-actions .favorite-button {
+  background: #F9DDE8;
+  border-color: #F4C9D6;
+}
+
+.message-actions .favorite-button.is-saved {
+  background: #F4C9D6;
+  color: #963D66;
+}
+
+/* Mobile encouragement area */
+
+@media (max-width: 600px) {
+  .personal-context label {
+    font-size: 2rem;
+  }
+
+  .personal-context textarea {
+    min-height: 120px;
+    font-size: 1rem;
+  }
+
+  .encouragement-card > .generate-button {
+    font-size: 1.5rem;
+    padding: 16px 12px;
+  }
+
+  .generated-message {
+    padding: 20px;
+  }
+
+  .generated-message h3 {
+    font-size: 1.7rem;
+  }
+
+  .message-actions button {
+    flex: 1 1 auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .encouragement-card > .generate-button {
+    transition: none;
+  }
+
+  .encouragement-card > .generate-button:hover:not(:disabled) {
+    transform: none;
+  }
 }

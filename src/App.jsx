@@ -1,5 +1,4 @@
 
-
 import { useState } from "react";
 import Header from "./components/Header";
 import MoodSelector from "./components/MoodSelector";
@@ -15,24 +14,32 @@ function App() {
     <div className="app">
       <Header />
 
-      <main>
-        <MoodSelector
-          selectedMood={selectedMood}
-          onMoodChange={setSelectedMood}
-        />
+      <main className="dashboard">
+        <section className="dashboard-main">
+          <MoodSelector
+            selectedMood={selectedMood}
+            onMoodChange={setSelectedMood}
+          />
 
-        <CategorySelector
-          selectedCategory={selectedCategory}
-          onCategoryChange={setSelectedCategory}
-        />
+          <CategorySelector
+            selectedCategory={selectedCategory}
+            onCategoryChange={setSelectedCategory}
+          />
 
-        <EncouragementCard
-          mood={selectedMood}
-          category={selectedCategory}
-        />
+          <EncouragementCard
+            mood={selectedMood}
+            category={selectedCategory}
+          />
+        </section>
+
+        <aside className="kindness-hub">
+          <h2>Kindness Hub 💗</h2>
+          <p>Your little space for encouragement and growth.</p>
+        </aside>
       </main>
     </div>
   );
 }
 
 export default App;
+
