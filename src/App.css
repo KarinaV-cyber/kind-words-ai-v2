@@ -1600,3 +1600,134 @@ body {
     box-sizing: border-box;
   }
 }
+/* Stage 2 - Daily Encouragement */
+
+.back-button {
+  background: #E5DFF8;
+  color: var(--royal-blue);
+  border: 1px solid #DDD4F5;
+  border-radius: 50px;
+  padding: 10px 20px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 24px;
+  transition: background 0.25s ease;
+}
+
+.back-button:hover {
+  background: #D8CEF5;
+}
+
+.daily-encouragement {
+  background: linear-gradient(
+    145deg,
+    #FFF0D1,
+    #FFF9EC
+  );
+  border: 2px solid #FFFFFF;
+  border-radius: 28px;
+  padding: 40px 28px;
+  text-align: center;
+  box-shadow: 0 8px 24px rgba(190, 150, 70, 0.12);
+}
+
+.daily-encouragement h2 {
+  font-family: "Caveat", cursive;
+  font-size: clamp(2rem, 4vw, 3rem);
+  color: var(--royal-blue);
+  margin-bottom: 12px;
+}
+
+.daily-encouragement > p {
+  color: #76687D;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.daily-message {
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid #F1DBAA;
+  border-radius: 24px;
+  padding: 32px 24px;
+  margin-top: 28px;
+}
+
+.daily-message p {
+  color: var(--royal-blue);
+  font-size: 1.15rem;
+  line-height: 1.9;
+  margin-bottom: 24px;
+}
+
+.daily-message span {
+  display: block;
+  font-family: "Caveat", cursive;
+  font-size: 2rem;
+  color: #B65A89;
+}
+
+/* Daily Encouragement - Mobile */
+
+@media (max-width: 600px) {
+  .daily-encouragement {
+    padding: 24px 14px;
+    border-radius: 22px;
+  }
+
+  .daily-message {
+    padding: 24px 16px;
+  }
+
+  .daily-message p {
+    font-size: 1rem;
+  }
+
+  .back-button {
+    font-size: 0.85rem;
+    padding: 10px 16px;
+  }
+}
+/* Daily Encouragement Date */
+
+.daily-date {
+  display: block;
+  font-family: "Caveat", cursive;
+  font-size: 1.5rem;
+  color: #92703B;
+  margin-bottom: 20px;
+}
+/* Daily Encouragement Actions */
+
+.daily-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.daily-copy-button {
+  background: #FFF0D1;
+  color: var(--royal-blue);
+  border: 1px solid #F1DBAA;
+  border-radius: 50px;
+  padding: 12px 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.25s ease;
+}
+
+.daily-copy-button:hover {
+  background: #FFE4A8;
+}
+/* Koko's Daily Goodbye */
+
+.daily-encouragement .daily-goodbye {
+  font-family: "Caveat", cursive;
+  font-size: 1.4rem;
+  color: #92703B;
+  margin-top: 24px;
+  margin-bottom: 0;
+  line-height: 1.5;
+}

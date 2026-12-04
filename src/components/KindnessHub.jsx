@@ -1,12 +1,13 @@
 
-function KindnessHub() {
+function KindnessHub({ onViewChange }) {
   const hubItems = [
-    {
-      name: "Daily Encouragement",
-      emoji: "☀️",
-      description: "A little sunshine for your day.",
-      theme: "sunshine"
-    },
+   {
+  id: "daily",
+  name: "Daily Encouragement",
+  emoji: "☀️",
+  description: "A little sunshine for your day.",
+  theme: "sunshine"
+},
     {
       name: "My Kind Words",
       emoji: "💌",
@@ -36,12 +37,13 @@ function KindnessHub() {
 
       <div className="hub-options">
         {hubItems.map((item) => (
-          <button
-            key={item.name}
-            type="button"
-            className={`hub-card ${item.theme}`}
-            disabled
-          >
+         <button
+  key={item.name}
+  type="button"
+  className={`hub-card ${item.theme}`}
+  onClick={() => onViewChange(item.id)}
+  disabled={!item.id}
+>
             <span className="hub-emoji" aria-hidden="true">
               {item.emoji}
             </span>

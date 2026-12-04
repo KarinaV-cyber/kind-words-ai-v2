@@ -5,36 +5,58 @@ import MoodSelector from "./components/MoodSelector";
 import CategorySelector from "./components/CategorySelector";
 import EncouragementCard from "./components/EncouragementCard";
 import KindnessHub from "./components/KindnessHub";
+import DailyEncouragement from "./components/DailyEncouragement";
 import "./App.css";
 
 function App() {
   const [selectedMood, setSelectedMood] = useState("");
   const [selectedCategory, setSelectedCategory] = useState("");
+  const [activeView, setActiveView] = useState("home");
 
   return (
     <div className="app">
       <Header />
 
-      <main className="dashboard">
-        <section className="dashboard-main">
-          <MoodSelector
-            selectedMood={selectedMood}
-            onMoodChange={setSelectedMood}
-          />
+     <main className="dashboard">
+  <section className="dashboard-main">
 
-          <CategorySelector
-            selectedCategory={selectedCategory}
-            onCategoryChange={setSelectedCategory}
-          />
+    {activeView === "home" && (
+      <>
+        <MoodSelector
+          selectedMood={selectedMood}
+          onMoodChange={setSelectedMood}
+        />
 
-          <EncouragementCard
-            mood={selectedMood}
-            category={selectedCategory}
-          />
-        </section>
+        <CategorySelector
+          selectedCategory={selectedCategory}
+          onCategoryChange={setSelectedCategory}
+        />
 
-        <KindnessHub />
-      </main>
+        <EncouragementCard
+          mood={selectedMood}
+          category={selectedCategory}
+        />
+      </>
+    )}
+
+    {activeView === "daily" && (
+      <>
+        <button
+          type="button"
+          className="back-button"
+          onClick={() => setActiveView("home")}
+        >
+          ← Back to Home
+        </button>
+
+        <DailyEncouragement />
+      </>
+    )}
+
+  </section>
+
+  <KindnessHub onViewChange={setActiveView} />
+</main>
     </div>
   );
 }
