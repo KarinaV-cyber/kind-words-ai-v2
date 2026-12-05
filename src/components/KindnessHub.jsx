@@ -8,7 +8,7 @@ function KindnessHub({ onViewChange }) {
   description: "A little sunshine for your day.",
   theme: "sunshine"
 },
-    {
+    { id: "favorites",
       name: "My Kind Words",
       emoji: "💌",
       description: "Keep the words that touch your heart.",

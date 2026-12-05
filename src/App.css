@@ -1731,3 +1731,213 @@ body {
   margin-bottom: 0;
   line-height: 1.5;
 }
+/* ========================================
+   Stage 2.2 - My Kind Words
+======================================== */
+
+.my-kind-words {
+  background: linear-gradient(
+    145deg,
+    #FFF3F2,
+    #F3E9FA
+  );
+  border: 2px solid #FFFFFF;
+  border-radius: 28px;
+  padding: 40px 28px;
+  text-align: center;
+  box-shadow: 0 8px 24px rgba(182, 90, 137, 0.10);
+}
+
+.my-kind-words h2 {
+  font-family: "Caveat", cursive;
+  font-size: clamp(2.2rem, 4vw, 3.2rem);
+  color: var(--royal-blue);
+  margin-bottom: 12px;
+}
+
+.my-kind-words > p {
+  color: #76687D;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.my-kind-words .saved-message-count {
+  display: inline-block;
+  background: #F9DDE8;
+  color: #963D66;
+  border: 1px solid #EBC8DA;
+  border-radius: 50px;
+  padding: 8px 18px;
+  margin: 12px 0 24px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+/* My Kind Words - Message Actions */
+
+.saved-word-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-top: 16px;
+  border-top: 1px solid #E5DFF8;
+}
+
+.saved-word-copy {
+  background: #E5DFF8;
+  color: var(--royal-blue);
+  border: 1px solid #DDD4F5;
+  border-radius: 50px;
+  padding: 10px 18px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.25s ease,
+              transform 0.25s ease;
+}
+
+.saved-word-copy:hover {
+  background: #D8CEF5;
+  transform: translateY(-2px);
+}
+
+.saved-word-remove {
+  background: transparent;
+  color: #963D66;
+  border: 1px solid #EBC8DA;
+  border-radius: 50px;
+  padding: 10px 18px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.25s ease,
+              transform 0.25s ease;
+}
+
+.saved-word-remove:hover {
+  background: #F9DDE8;
+  transform: translateY(-2px);
+}
+/* My Kind Words - Welcoming Empty State */
+
+.my-kind-words-empty {
+  background: linear-gradient(
+    145deg,
+    #FFFFFF,
+    #FFF9FC
+  );
+  border: 1px dashed #D8C9EB;
+  border-radius: 24px;
+  padding: 32px 24px;
+  text-align: center;
+  box-shadow: 0 5px 16px rgba(182, 90, 137, 0.06);
+}
+
+.empty-koko-image {
+  display: block;
+  width: 180px;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto 16px;
+  animation: kokoFloat 4s ease-in-out infinite;
+}
+
+.my-kind-words-empty h3 {
+  font-family: "Caveat", cursive;
+  font-size: 2.2rem;
+  color: var(--royal-blue);
+  margin-bottom: 12px;
+}
+
+.my-kind-words-empty p {
+  color: #76687D;
+  font-size: 1rem;
+  line-height: 1.8;
+  max-width: 420px;
+  margin: 0 auto 20px;
+}
+
+.my-kind-words-empty > span {
+  display: block;
+  font-family: "Caveat", cursive;
+  font-size: 1.8rem;
+  color: #B65A89;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .empty-koko-image {
+    animation: none;
+  }
+}
+/* My Kind Words - Mobile Responsive */
+
+@media (max-width: 600px) {
+
+  .my-kind-words {
+    padding: 24px 14px;
+    border-radius: 22px;
+    min-width: 0;
+  }
+
+  .my-kind-words h2 {
+    font-size: 2.4rem;
+  }
+
+  .my-kind-words > p {
+    font-size: 0.95rem;
+  }
+
+  .saved-words-list {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .saved-word-card {
+    padding: 20px 16px;
+    border-radius: 20px;
+    min-width: 0;
+  }
+
+  .saved-word-card .saved-word-category {
+    font-size: 0.78rem;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+
+  .saved-word-card .saved-word-message {
+    font-size: 1rem;
+    line-height: 1.8;
+  }
+
+  .saved-word-signature {
+    font-size: 1.6rem;
+  }
+
+  .saved-word-actions {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .saved-word-copy,
+  .saved-word-remove {
+    width: 100%;
+    min-height: 44px;
+  }
+
+  .my-kind-words-empty {
+    padding: 24px 16px;
+  }
+
+  .empty-koko-image {
+    width: 140px;
+  }
+
+  .my-kind-words-empty h3 {
+    font-size: 1.9rem;
+  }
+
+  .my-kind-words-empty p {
+    font-size: 0.95rem;
+  }
+}
